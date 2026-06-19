@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Inventaris Barang Perkebunan",
+  "description": "Aplikasi manajemen inventaris barang perkebunan lengkap dengan dashboard statistik, manajemen kategori, manajemen data barang, serta pencatatan transaksi barang masuk dan barang keluar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

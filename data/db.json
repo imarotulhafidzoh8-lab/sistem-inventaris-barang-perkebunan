@@ -1,0 +1,218 @@
+{
+  "kategori": [
+    {
+      "id": 1,
+      "nama_kategori": "Pupuk & Nutrisi"
+    },
+    {
+      "id": 2,
+      "nama_kategori": "Pestisida & Herbisida"
+    },
+    {
+      "id": 3,
+      "nama_kategori": "Bibit & Tanaman"
+    },
+    {
+      "id": 4,
+      "nama_kategori": "Alat Pelindung Diri (APD)"
+    },
+    {
+      "id": 5,
+      "nama_kategori": "Suku Cadang Mesin Kebun"
+    }
+  ],
+  "barang": [
+    {
+      "id": 1,
+      "kode_barang": "BRG001",
+      "nama_barang": "Pupuk NPK Mutiara 16-16-16",
+      "kategori_id": 1,
+      "stok": 155,
+      "satuan": "Sak",
+      "lokasi_penyimpanan": "Gudang Pupuk Barat"
+    },
+    {
+      "id": 2,
+      "kode_barang": "BRG002",
+      "nama_barang": "Herbisida RoundUp 486 SL",
+      "kategori_id": 2,
+      "stok": 110,
+      "satuan": "Liter",
+      "lokasi_penyimpanan": "Gudang Kimia Utara"
+    },
+    {
+      "id": 3,
+      "kode_barang": "BRG003",
+      "nama_barang": "Bibit Sawit Unggul DxS Chalmer",
+      "kategori_id": 3,
+      "stok": 700,
+      "satuan": "Pohon",
+      "lokasi_penyimpanan": "Pembibitan Blok C"
+    },
+    {
+      "id": 4,
+      "kode_barang": "BRG004",
+      "nama_barang": "Sepatu Boot Karet Hijau",
+      "kategori_id": 4,
+      "stok": 30,
+      "satuan": "Pasang",
+      "lokasi_penyimpanan": "Gudang APD Utama"
+    },
+    {
+      "id": 5,
+      "kode_barang": "BRG005",
+      "nama_barang": "Mata Pisau Egrek Sawit",
+      "kategori_id": 5,
+      "stok": 25,
+      "satuan": "Pcs",
+      "lokasi_penyimpanan": "Gudang Perkakas Barat"
+    },
+    {
+      "id": 6,
+      "kode_barang": "BRG006",
+      "nama_barang": "Cangkul Baja",
+      "kategori_id": 5,
+      "stok": 20,
+      "satuan": "Unit",
+      "lokasi_penyimpanan": "Gudang Peralatan"
+    },
+    {
+      "id": 7,
+      "kode_barang": "BRG007",
+      "nama_barang": "Sekop Besi",
+      "kategori_id": 5,
+      "stok": 15,
+      "satuan": "Unit",
+      "lokasi_penyimpanan": "Gudang Peralatan"
+    },
+    {
+      "id": 8,
+      "kode_barang": "BRG008",
+      "nama_barang": "Sprayer Manual 16 Liter",
+      "kategori_id": 2,
+      "stok": 10,
+      "satuan": "Unit",
+      "lokasi_penyimpanan": "Gudang Kimia Utara"
+    },
+    {
+      "id": 9,
+      "kode_barang": "BRG009",
+      "nama_barang": "Gunting Pangkas Tanaman",
+      "kategori_id": 5,
+      "stok": 12,
+      "satuan": "Unit",
+      "lokasi_penyimpanan": "Gudang Peralatan"
+    },
+    {
+      "id": 10,
+      "kode_barang": "BRG010",
+      "nama_barang": "Parang Tebas",
+      "kategori_id": 5,
+      "stok": 8,
+      "satuan": "Unit",
+      "lokasi_penyimpanan": "Gudang Peralatan"
+    },
+    {
+      "id": 11,
+      "kode_barang": "BRG011",
+      "nama_barang": "Timbangan Digital",
+      "kategori_id": 5,
+      "stok": 5,
+      "satuan": "Unit",
+      "lokasi_penyimpanan": "Laboratorium Perkebunan"
+    },
+    {
+      "id": 12,
+      "kode_barang": "BRG012",
+      "nama_barang": "Selang Penyiraman 50 Meter",
+      "kategori_id": 5,
+      "stok": 7,
+      "satuan": "Roll",
+      "lokasi_penyimpanan": "Gudang Peralatan"
+    },
+    {
+      "id": 13,
+      "kode_barang": "BRG013",
+      "nama_barang": "Gerobak Sorong",
+      "kategori_id": 5,
+      "stok": 4,
+      "satuan": "Unit",
+      "lokasi_penyimpanan": "Gudang Peralatan"
+    },
+    {
+      "id": 14,
+      "kode_barang": "BRG014",
+      "nama_barang": "Helm Safety",
+      "kategori_id": 4,
+      "stok": 25,
+      "satuan": "Unit",
+      "lokasi_penyimpanan": "Gudang APD Utama"
+    },
+    {
+      "id": 15,
+      "kode_barang": "BRG015",
+      "nama_barang": "Kacamata Safety",
+      "kategori_id": 4,
+      "stok": 30,
+      "satuan": "Unit",
+      "lokasi_penyimpanan": "Gudang APD Utama"
+    }
+  ],
+  "barang_masuk": [
+    {
+      "id": 1,
+      "barang_id": 1,
+      "tanggal_masuk": "2026-06-01",
+      "jumlah_masuk": 100,
+      "keterangan": "Restock bulanan dari supplier utama"
+    },
+    {
+      "id": 2,
+      "barang_id": 2,
+      "tanggal_masuk": "2026-06-05",
+      "jumlah_masuk": 40,
+      "keterangan": "Pembelian darurat penanganan gulma"
+    },
+    {
+      "id": 3,
+      "barang_id": 3,
+      "tanggal_masuk": "2026-06-10",
+      "jumlah_masuk": 200,
+      "keterangan": "Bibit tambahan sertifikasi Socfindo"
+    }
+  ],
+  "barang_keluar": [
+    {
+      "id": 1,
+      "barang_id": 1,
+      "tanggal_keluar": "2026-06-12",
+      "jumlah_keluar": 30,
+      "keterangan": "Pemupukan kelapa sawit Blok B"
+    },
+    {
+      "id": 2,
+      "barang_id": 2,
+      "tanggal_keluar": "2026-06-14",
+      "jumlah_keluar": 15,
+      "keterangan": "Penyemprotan herbisida piringan sawit"
+    }
+  ],
+  "mahasiswa": [
+    {
+      "id_mahasiswa": 1,
+      "nim": "24781074",
+      "nama": "Imarotul Hafidzoh",
+      "password": "12345"
+    }
+  ],
+  "peminjaman": [
+    {
+      "id_pinjam": 1,
+      "mahasiswa_id": 1,
+      "barang_id": 1,
+      "tanggal_pinjam": "2026-06-19",
+      "jumlah": 2,
+      "status": "Menunggu"
+    }
+  ]
+}
